@@ -1,0 +1,14 @@
+(library
+ (wrapped false)
+ (public_name fenix-ml)
+ (name fenix)
+ (preprocess
+  (pps ppx_deriving_yojson ppx_deriving.show))
+ (libraries
+  cohttp-lwt-unix
+  lwt
+  uri
+  unix
+  ppx_deriving
+  ppx_deriving_yojson
+  yojson))
